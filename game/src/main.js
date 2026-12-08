@@ -1,4 +1,5 @@
-// Street Kings Soccer: match loop, keyboard control, passing and shooting.
+// Street Kings Soccer: match loop, keyboard control, passing, sprinting and shooting.
+// A 90-second 7v7 match: RED (you) against BLUE, ending at full time.
 import { makeTeam, HOME_KIT, AWAY_KIT } from './teams.js';
 import { stepBall, kick } from './physics.js';
 import { stepAI } from './ai.js';

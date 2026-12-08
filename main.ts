@@ -22,6 +22,11 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Street Kings Soccer entry: hands the 7v7 browser soccer game in game/ to the grader,
+// together with its screenshots and the dossier the judge reads.
+const ENTRY_NAME = 'Street Kings Soccer';
+console.log(`Preparing ${ENTRY_NAME} for the grader in ${out}`);
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
